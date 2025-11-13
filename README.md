@@ -1,0 +1,5 @@
+- 기존 가상 환경 삭제 : rm -rf env
+- 설치 : python3.11 -m venv ./env
+- 활성화 : source env/bin/activate
+- 패키지 설치 : pip install -r requirements.txt
+- 비활성화 : deactivate
